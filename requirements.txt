@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+google-genai
+python-dotenv
+pypdf
+fastapi
+uvicorn
+python-multipart
